@@ -1,0 +1,82 @@
+{
+ "school": "Sunrise Valley Public School",
+ "upi": "sunrisevalley@upi",
+ "holidays": {
+  "01-01": "New Year",
+  "01-14": "Makar Sankranti",
+  "01-26": "Republic Day",
+  "03-04": "Holi",
+  "04-14": "Dr Ambedkar Jayanti",
+  "05-01": "Maharashtra Day",
+  "08-15": "Independence Day",
+  "09-14": "Ganesh Chaturthi",
+  "10-02": "Gandhi Jayanti",
+  "10-20": "Dussehra",
+  "11-01": "Kannada Rajyotsava",
+  "11-08": "Diwali (Lakshmi Pujan)",
+  "11-24": "Guru Nanak Jayanti",
+  "12-25": "Christmas"
+ },
+ "events": [
+  [
+   "2026-12-12",
+   "Annual Function",
+   "Cultural"
+  ],
+  [
+   "2026-12-18",
+   "Science Exhibition",
+   "Academic"
+  ],
+  [
+   "2026-12-24",
+   "Winter break begins",
+   "Holiday"
+  ],
+  [
+   "2027-01-26",
+   "Republic Day Parade",
+   "National"
+  ],
+  [
+   "2027-02-15",
+   "Sports Day",
+   "Sports"
+  ],
+  [
+   "2027-03-10",
+   "Term II exams begin",
+   "Exam"
+  ]
+ ],
+ "periods": [
+  "9:00",
+  "9:45",
+  "10:30",
+  "11:30",
+  "12:15",
+  "1:00"
+ ],
+ "days": [
+  "Mon",
+  "Tue",
+  "Wed",
+  "Thu",
+  "Fri"
+ ],
+ "subjects": [
+  "Maths",
+  "Science",
+  "English",
+  "Hindi",
+  "Social"
+ ],
+ "classes": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "exams": "FA1–FA4 (20 marks each) and SA1 & SA2 (Theory 80 + Practical 20)",
+ "grades": "A+ 90–100 · A 80–89 · B+ 70–79 · B 60–69 · C+ 50–59 · C 40–49 · D 35–39 · E below 35"
+}

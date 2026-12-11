@@ -1,0 +1,2 @@
+{"name":"sunrise-valley-school-system","version":"1.0.0","private":true,
+ "scripts":{"install-all":"cd server && npm install","start":"cd server && npm start","dev":"cd server && npm run dev","verify":"node tools/verify.js"}}

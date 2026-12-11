@@ -1,0 +1,6 @@
+/* teacher attendance report with year / month / day filter */
+let tah={y:+TODAY.slice(0,4),m:+TODAY.slice(5,7),d:''};tNav.push(['ah','📆 Attendance report']);
+TX.ah=(c,cs,pick,SS)=>{const{y,m,d}=tah;const f=`<div class="bar">${pick}<select onchange="tah.y=+this.value;tah.d='';go()">${[2025,2026,2027].map(x=>`<option ${x==y?'selected':''}>${x}</option>`).join('')}</select><select onchange="tah.m=+this.value;tah.d='';go()"><option value="0">All months</option>${MN.map((n,i)=>`<option value="${i+1}" ${m==i+1?'selected':''}>${n}</option>`).join('')}</select><input type="date" value="${d}" style="width:auto" onchange="tah.d=this.value;if(this.value){tah.y=+this.value.slice(0,4);tah.m=+this.value.slice(5,7)}go()"><button class="x gh" onclick="tah={y:+TODAY.slice(0,4),m:+TODAY.slice(5,7),d:''};go()">This month</button></div>`;
+if(d)return f+tbl(['Roll','Div','Student','Status on '+d],SS.map(s=>[s.r,s.sc,E(s.n),pill(attOn(s,d))]));
+if(m)return f+tbl(['Roll','Div','Student','Present','Absent','Late','Holidays','%'],SS.map(s=>{const r=mSt(s,y,m);return[s.r,s.sc,E(s.n),r.P,r.A,r.L,r.H,r.p+'%']}));
+return f+tbl(['Roll','Div','Student','Present','Absent','Late','%'],SS.map(s=>{const t={P:0,A:0,L:0};for(let k=1;k<=12;k++){const r=mSt(s,y,k);t.P+=r.P;t.A+=r.A;t.L+=r.L}return[s.r,s.sc,E(s.n),t.P,t.A,t.L,(t.P+t.A+t.L?Math.round((t.P+t.L)/(t.P+t.A+t.L)*100):0)+'%']}))};
